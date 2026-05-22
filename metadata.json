@@ -1,0 +1,6 @@
+{
+  "name": "GameSquad",
+  "description": "A dark, premium gaming community platform features simulated vocal lobes, real-time looking-for-group matchmaking, progress badges, XP gamification, and an AI squad matching assistant powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
